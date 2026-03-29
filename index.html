@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DesignShots — Discover the World's Top Designers</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ====== PROMO BAR ====== -->
+<div class="promo-bar">
+  🎉 Get 20% off your first design project! Use code <strong>WELCOME20</strong> &nbsp;<a href="#">Get Started →</a>
+</div>
+
+<!-- ====== NAVBAR ====== -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-ball"></div>
+    DesignShots
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#">Shots</a></li>
+    <li><a href="#">Designers</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Hire Talent</a></li>
+    <li><a href="#">Community</a></li>
+  </ul>
+
+  <div class="nav-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="11" cy="11" r="8"/>
+      <path d="m21 21-4.35-4.35"/>
+    </svg>
+    <input type="text" placeholder="Search designs..." />
+  </div>
+
+  <div class="nav-actions">
+    <button id="theme-toggle">🌙</button>
+    <button class="btn-login">Log In</button>
+    <button class="btn-signup">Sign Up</button>
+  </div>
+</nav>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <h1>Discover the World's<br><em>Top Designers</em></h1>
+  <p>Explore work from the most talented and accomplished designers ready to take on your next project.</p>
+
+  <div class="hero-search-wrap">
+    <div class="hero-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"
+           style="width:18px;height:18px;margin-right:10px;flex-shrink:0">
+        <circle cx="11" cy="11" r="8"/>
+        <path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" placeholder="Search design shots, designers, colors…" />
+      <button class="hero-search-btn">Search</button>
+    </div>
+  </div>
+
+  <div class="popular-tags">
+    <span>Popular:</span>
+    <a href="#">dashboard</a>
+    <a href="#">landing page</a>
+    <a href="#">e-commerce</a>
+    <a href="#">logo</a>
+    <a href="#">mobile app</a>
+    <a href="#">branding</a>
+  </div>
+</section>
+
+<!-- ====== CATEGORY SCROLL ====== -->
+<div class="category-scroll">
+  <div class="category-track">
+    <a href="#" class="cat-pill"><span class="cat-icon">🎨</span><span class="cat-label">Illustration</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">💻</span><span class="cat-label">Web Design</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">📱</span><span class="cat-label">Mobile</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🎬</span><span class="cat-label">Animation</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🏷️</span><span class="cat-label">Branding</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🔤</span><span class="cat-label">Typography</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">📦</span><span class="cat-label">Product</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🖨️</span><span class="cat-label">Print</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🤖</span><span class="cat-label">AI Design</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🗺️</span><span class="cat-label">Maps</span></a>
+    <!-- Duplicate for infinite scroll loop -->
+    <a href="#" class="cat-pill"><span class="cat-icon">🎨</span><span class="cat-label">Illustration</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">💻</span><span class="cat-label">Web Design</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">📱</span><span class="cat-label">Mobile</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🎬</span><span class="cat-label">Animation</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🏷️</span><span class="cat-label">Branding</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🔤</span><span class="cat-label">Typography</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">📦</span><span class="cat-label">Product</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🖨️</span><span class="cat-label">Print</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🤖</span><span class="cat-label">AI Design</span></a>
+    <a href="#" class="cat-pill"><span class="cat-icon">🗺️</span><span class="cat-label">Maps</span></a>
+  </div>
+</div>
+
+<!-- ====== FILTER BAR ====== -->
+<div class="filter-bar">
+  <button class="filter-tab active">Popular</button>
+  <button class="filter-tab">New &amp; Noteworthy</button>
+  <div class="filter-bar-divider"></div>
+  <button class="filter-tab">Discover</button>
+  <button class="filter-tab">Animation</button>
+  <button class="filter-tab">Branding</button>
+  <button class="filter-tab">Illustration</button>
+  <button class="filter-tab">Mobile</button>
+  <button class="filter-tab">Product Design</button>
+  <button class="filter-tab">Typography</button>
+  <button class="filter-tab">Web Design</button>
+  <div class="filter-right">
+    <button>🎨 Color</button>
+    <button>⏱ Timeframe</button>
+    <button>⚙ Filters</button>
+  </div>
+</div>
+
+<!-- ====== SHOTS GRID ====== -->
+<div class="main-container">
+  <div class="shots-grid">
+
+    <!-- CARD 1 — Logo Branding (Dark Purple) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#0f0f1a,#1a0533,#2d0066);height:220px;display:flex;align-items:center;justify-content:center;border-radius:16px 16px 0 0;">
+          <div style="text-align:center;padding:20px;">
+            <div style="width:60px;height:60px;background:linear-gradient(135deg,#7c3aed,#a855f7);border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;">
+              <div style="width:28px;height:28px;background:white;clip-path:polygon(50% 0%,100% 100%,0% 100%);"></div>
+            </div>
+            <div style="color:white;font-weight:700;font-size:15px;letter-spacing:1px;">NEXUS</div>
+            <div style="color:rgba(255,255,255,0.5);font-size:10px;margin-top:4px;letter-spacing:2px;">BRAND IDENTITY</div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Nexus // Logo &amp; Branding</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#a855f7);flex-shrink:0;"></div>
+            <span class="author-name">StudioAlpha</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 2.3k</span><span>👁 81</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 — Real Estate Website (Cream/Beige) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(160deg,#f9f1e7,#f0d9b5);height:280px;border-radius:16px 16px 0 0;padding:20px;overflow:hidden;">
+          <div style="background:white;border-radius:12px;padding:14px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+            <div style="height:8px;width:60%;background:#e5e5e5;border-radius:4px;margin-bottom:8px;"></div>
+            <div style="height:8px;width:40%;background:#e5e5e5;border-radius:4px;margin-bottom:16px;"></div>
+            <div style="display:flex;gap:8px;margin-bottom:12px;">
+              <div style="flex:1;height:60px;background:#f5f5f5;border-radius:8px;"></div>
+              <div style="flex:1;height:60px;background:#f5f5f5;border-radius:8px;"></div>
+            </div>
+            <div style="background:linear-gradient(90deg,#ea4c89,#c0375f);height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <div style="width:40px;height:4px;background:rgba(255,255,255,0.6);border-radius:2px;"></div>
+            </div>
+          </div>
+          <div style="position:absolute;bottom:-10px;right:20px;width:80px;height:80px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:50%;opacity:0.3;"></div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Luxury Real Estate Website Design</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#f093fb,#f5576c);flex-shrink:0;"></div>
+            <span class="author-name">Ronas IT Team</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 10.1k</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 — Logo (Black/Orange) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:#0a0a0a;height:200px;border-radius:16px 16px 0 0;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,100,0,0.2),transparent 60%);"></div>
+          <div style="width:70px;height:70px;border:3px solid #ff6400;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;">
+            <div style="font-size:28px;font-weight:900;color:white;">R</div>
+          </div>
+          <div style="position:absolute;bottom:16px;width:100%;text-align:center;">
+            <div style="color:rgba(255,255,255,0.3);font-size:9px;letter-spacing:3px;">RAPID DELIVERY</div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Delivery SaaS — Logo Design</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#ff6400;flex-shrink:0;"></div>
+            <span class="author-name">Alex Tass</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 3.9k</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 — Traffic Dashboard (Dark Blue) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);height:300px;border-radius:16px 16px 0 0;padding:16px;overflow:hidden;">
+          <div style="background:rgba(255,255,255,0.05);border-radius:10px;padding:12px;border:1px solid rgba(255,255,255,0.08);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <div style="color:rgba(255,255,255,0.8);font-size:12px;font-weight:600;">Traffic Dashboard</div>
+              <div style="background:#e54f4f;width:6px;height:6px;border-radius:50%;"></div>
+            </div>
+            <div style="display:flex;gap:6px;margin-bottom:10px;">
+              <div style="flex:1;background:rgba(255,255,255,0.04);border-radius:6px;padding:8px;text-align:center;">
+                <div style="color:#64b5f6;font-size:14px;font-weight:700;">2.4M</div>
+                <div style="color:rgba(255,255,255,0.3);font-size:9px;">requests</div>
+              </div>
+              <div style="flex:1;background:rgba(255,255,255,0.04);border-radius:6px;padding:8px;text-align:center;">
+                <div style="color:#81c784;font-size:14px;font-weight:700;">99.9%</div>
+                <div style="color:rgba(255,255,255,0.3);font-size:9px;">uptime</div>
+              </div>
+            </div>
+            <div style="height:50px;background:rgba(255,255,255,0.03);border-radius:6px;overflow:hidden;position:relative;">
+              <svg viewBox="0 0 160 50" style="width:100%;height:100%;position:absolute;top:0;left:0">
+                <defs>
+                  <linearGradient id="grd" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#64b5f6" stop-opacity="0.15"/>
+                    <stop offset="1" stop-color="#64b5f6" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <polyline points="0,40 20,35 40,20 60,25 80,10 100,18 120,8 140,15 160,5"
+                  fill="none" stroke="#64b5f6" stroke-width="1.5" stroke-linecap="round"/>
+                <polyline points="0,40 20,35 40,20 60,25 80,10 100,18 120,8 140,15 160,5 160,50 0,50"
+                  fill="url(#grd)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Vexto Dashboard — Traffic Management</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#64b5f6,#1565c0);flex-shrink:0;"></div>
+            <span class="author-name">RonDesignLab</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 4.3k</span><span>👁 116</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 — Smart Home App (Orange) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(160deg,#fff7f0,#ffe5cc);height:260px;border-radius:16px 16px 0 0;padding:20px;position:relative;overflow:hidden;">
+          <div style="background:white;border-radius:24px;padding:16px;box-shadow:0 8px 30px rgba(255,120,0,0.12);max-width:140px;margin:0 auto;">
+            <div style="background:#ff7b00;border-radius:50%;width:40px;height:40px;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:18px;">🏠</div>
+            <div style="height:6px;background:#ffe5cc;border-radius:3px;margin-bottom:6px;"></div>
+            <div style="height:6px;background:#ffe5cc;border-radius:3px;width:70%;margin-bottom:12px;"></div>
+            <div style="background:#ff7b00;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <div style="width:30px;height:3px;background:rgba(255,255,255,0.8);border-radius:2px;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Smart Home iOS App Design</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#ff7b00,#ff3d00);flex-shrink:0;"></div>
+            <span class="author-name">Purrweb UI</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 6.5k</span><span>👁 162</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6 — Crypto Dashboard (Dark) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#0d1117,#161b22);height:240px;border-radius:16px 16px 0 0;padding:16px;position:relative;overflow:hidden;">
+          <div style="position:absolute;top:10px;right:10px;background:rgba(255,255,255,0.05);border-radius:8px;padding:6px 10px;">
+            <div style="color:rgba(255,255,255,0.5);font-size:9px;">CRYPTO PORTFOLIO</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:30px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.04);padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="width:20px;height:20px;background:#f7931a;border-radius:50%;flex-shrink:0;"></div>
+                <div style="color:rgba(255,255,255,0.8);font-size:11px;font-weight:600;">BTC</div>
+              </div>
+              <div style="color:#4caf50;font-size:11px;font-weight:600;">+2.4%</div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.04);padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="width:20px;height:20px;background:#627eea;border-radius:50%;flex-shrink:0;"></div>
+                <div style="color:rgba(255,255,255,0.8);font-size:11px;font-weight:600;">ETH</div>
+              </div>
+              <div style="color:#f44336;font-size:11px;font-weight:600;">-1.1%</div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.04);padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="width:20px;height:20px;background:#26a17b;border-radius:50%;flex-shrink:0;"></div>
+                <div style="color:rgba(255,255,255,0.8);font-size:11px;font-weight:600;">USDT</div>
+              </div>
+              <div style="color:#4caf50;font-size:11px;font-weight:600;">+0.1%</div>
+            </div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Crypto Dashboard Page</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#627eea,#a855f7);flex-shrink:0;"></div>
+            <span class="author-name">Never Before Seen</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 1.3k</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 7 — Wordmark (Green) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);height:220px;border-radius:16px 16px 0 0;display:flex;align-items:center;justify-content:center;">
+          <div style="text-align:center;">
+            <div style="font-family:'Fraunces',serif;font-size:48px;font-style:italic;color:#2e7d32;line-height:1;">Amor</div>
+            <div style="width:60px;height:2px;background:#2e7d32;margin:8px auto;opacity:0.4;"></div>
+            <div style="font-size:10px;letter-spacing:3px;color:#558b2f;text-transform:uppercase;">Cleaning Co.</div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Amor ✦ Wordmark Design</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#2e7d32;flex-shrink:0;"></div>
+            <span class="author-name">Breno Bitencourt</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 8.4k</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 8 — Healthcare (Pink) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#fce4ec,#f8bbd9);height:300px;border-radius:16px 16px 0 0;padding:16px;overflow:hidden;">
+          <div style="background:white;border-radius:20px;padding:14px;box-shadow:0 6px 24px rgba(233,30,99,0.12);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+              <div style="font-size:12px;font-weight:700;color:#333;">Health Dashboard</div>
+              <div style="font-size:9px;color:#e91e63;background:#fce4ec;padding:2px 8px;border-radius:50px;">Active</div>
+            </div>
+            <div style="display:flex;gap:6px;margin-bottom:10px;">
+              <div style="flex:1;background:linear-gradient(135deg,#ea4c89,#c0375f);border-radius:8px;padding:8px;text-align:center;">
+                <div style="color:white;font-size:16px;font-weight:700;">72</div>
+                <div style="color:rgba(255,255,255,0.7);font-size:8px;">bpm</div>
+              </div>
+              <div style="flex:1;background:#f5f5f5;border-radius:8px;padding:8px;text-align:center;">
+                <div style="color:#333;font-size:16px;font-weight:700;">8.2k</div>
+                <div style="color:#999;font-size:8px;">steps</div>
+              </div>
+            </div>
+            <div style="height:4px;background:#f0f0f0;border-radius:2px;overflow:hidden;">
+              <div style="width:68%;height:100%;background:linear-gradient(90deg,#ea4c89,#c0375f);border-radius:2px;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Healthcare AI SaaS Landing Page</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#e91e63;flex-shrink:0;"></div>
+            <span class="author-name">Al Razi Siam</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 1k</span><span>👁 60</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 9 — Typography (Black) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:#1a1a1a;height:200px;border-radius:16px 16px 0 0;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:conic-gradient(from 0deg at 50% 50%,transparent 0deg,rgba(255,255,255,0.03) 60deg,transparent 120deg);"></div>
+          <div style="font-family:'Fraunces',serif;font-size:52px;font-weight:300;color:white;letter-spacing:-2px;position:relative;z-index:1;">Aa</div>
+          <div style="position:absolute;bottom:14px;left:14px;right:14px;display:flex;gap:6px;">
+            <div style="flex:1;height:3px;background:#ea4c89;border-radius:2px;"></div>
+            <div style="flex:2;height:3px;background:rgba(255,255,255,0.15);border-radius:2px;"></div>
+            <div style="flex:1;height:3px;background:rgba(255,255,255,0.08);border-radius:2px;"></div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Score Sharing Screen</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#ea4c89,#333);flex-shrink:0;"></div>
+            <span class="author-name">Oleg Frolov</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 1.2k</span><span>👁 14</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 10 — Logistics (Blue) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);height:260px;border-radius:16px 16px 0 0;padding:16px;overflow:hidden;">
+          <div style="background:white;border-radius:16px;padding:14px;box-shadow:0 4px 16px rgba(33,150,243,0.12);">
+            <div style="font-size:11px;font-weight:700;color:#1565c0;margin-bottom:10px;">🚚 Logistics Dashboard</div>
+            <div style="display:flex;gap:8px;margin-bottom:10px;">
+              <div style="flex:1;background:#e3f2fd;border-radius:8px;padding:8px;text-align:center;">
+                <div style="font-size:14px;font-weight:700;color:#1565c0;">142</div>
+                <div style="font-size:8px;color:#64b5f6;">deliveries</div>
+              </div>
+              <div style="flex:1;background:#e8f5e9;border-radius:8px;padding:8px;text-align:center;">
+                <div style="font-size:14px;font-weight:700;color:#2e7d32;">98%</div>
+                <div style="font-size:8px;color:#81c784;">on-time</div>
+              </div>
+            </div>
+            <div style="height:6px;background:#e3f2fd;border-radius:3px;overflow:hidden;margin-bottom:6px;">
+              <div style="width:78%;height:100%;background:linear-gradient(90deg,#1565c0,#42a5f5);border-radius:3px;"></div>
+            </div>
+            <div style="font-size:9px;color:#90caf9;">78% route efficiency</div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Logistics Brand Identity Design</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#1565c0;flex-shrink:0;"></div>
+            <span class="author-name">VALMAX</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 2.1k</span><span>👁 62</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 11 — Farmhouse Branding (Amber) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);height:220px;border-radius:16px 16px 0 0;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
+          <div style="position:absolute;width:120px;height:120px;background:rgba(255,152,0,0.15);border-radius:50%;top:-20px;left:-20px;"></div>
+          <div style="position:absolute;width:80px;height:80px;background:rgba(255,152,0,0.1);border-radius:50%;bottom:-10px;right:20px;"></div>
+          <div style="text-align:center;position:relative;z-index:1;">
+            <div style="font-size:32px;margin-bottom:6px;">🌿</div>
+            <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:600;color:#e65100;">Farmhouse</div>
+            <div style="font-size:9px;letter-spacing:2px;color:#bf360c;opacity:0.6;text-transform:uppercase;">Active Living</div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Farmhouse Style Branding</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#e65100;flex-shrink:0;"></div>
+            <span class="author-name">Gregory Grigoriou</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 1.9k</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 12 — Travel Website (Dark Teal) -->
+    <div class="shot-card">
+      <div style="position:relative">
+        <div style="background:linear-gradient(135deg,#1a1a2e,#0d1b2a);height:280px;border-radius:16px 16px 0 0;padding:16px;overflow:hidden;">
+          <div style="background:rgba(255,255,255,0.04);border-radius:14px;padding:14px;border:1px solid rgba(255,255,255,0.07);">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+              <div style="width:28px;height:28px;background:linear-gradient(135deg,#00bcd4,#0097a7);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;">✈</div>
+              <div>
+                <div style="color:white;font-size:11px;font-weight:600;">Travel Agency</div>
+                <div style="color:rgba(255,255,255,0.3);font-size:9px;">Explore the world</div>
+              </div>
+            </div>
+            <div style="background:rgba(0,188,212,0.1);border-radius:10px;padding:10px;border:1px solid rgba(0,188,212,0.2);">
+              <div style="color:rgba(255,255,255,0.5);font-size:9px;margin-bottom:4px;">DESTINATION</div>
+              <div style="color:white;font-size:13px;font-weight:600;">Bali, Indonesia 🌴</div>
+              <div style="color:rgba(0,188,212,0.8);font-size:11px;margin-top:6px;font-weight:600;">$1,299 / person</div>
+            </div>
+            <div style="background:linear-gradient(90deg,#00bcd4,#0097a7);height:30px;border-radius:8px;margin-top:10px;display:flex;align-items:center;justify-content:center;">
+              <div style="color:white;font-size:10px;font-weight:600;">Book Now</div>
+            </div>
+          </div>
+        </div>
+        <div class="shot-overlay">
+          <button class="overlay-btn">View</button>
+          <button class="overlay-btn heart">♥</button>
+        </div>
+      </div>
+      <div class="shot-meta">
+        <div class="shot-title">Travel Agency Website</div>
+        <div class="shot-author">
+          <div class="author-info">
+            <div style="width:24px;height:24px;border-radius:50%;background:#00bcd4;flex-shrink:0;"></div>
+            <span class="author-name">Wonklab</span>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <div class="shot-stats"><span>♥ 2.6k</span><span>👁 127</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end .shots-grid -->
+
+  <!-- Load More -->
+  <div style="text-align:center;margin-top:48px;padding-bottom:20px;">
+    <button class="load-more-btn"
+      style="padding:14px 40px;border-radius:50px;border:2px solid #efefef;background:white;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;cursor:pointer;color:#0d0d0d;transition:all 0.2s;"
+      onmouseover="this.style.borderColor='#ea4c89';this.style.color='#ea4c89'"
+      onmouseout="this.style.borderColor='#efefef';this.style.color='#0d0d0d'">
+      Load More Shots
+    </button>
+  </div>
+</div><!-- end .main-container -->
+
+<!-- ====== FOOTER ====== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <div class="logo-ball"></div>
+        DesignShots
+      </a>
+      <p>The world's leading community for creatives to share, grow, and get hired.</p>
+    </div>
+    <div class="footer-col">
+      <h4>For Designers</h4>
+      <a href="#">Go Pro</a>
+      <a href="#">Explore Design Work</a>
+      <a href="#">Design Blog</a>
+      <a href="#">Overtime Podcast</a>
+      <a href="#">Playoffs</a>
+    </div>
+    <div class="footer-col">
+      <h4>Hire Designers</h4>
+      <a href="#">Post a Job Opening</a>
+      <a href="#">Post a Freelance Project</a>
+      <a href="#">Search for Designers</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Support</a>
+      <a href="#">Media Kit</a>
+      <a href="#">Advertise with Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 DesignShots · <a href="#">Terms</a> · <a href="#">Privacy</a> · <a href="#">Cookies</a></span>
+    <div class="social-links">
+      <a href="#" title="Twitter">𝕏</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="Pinterest">📌</a>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
